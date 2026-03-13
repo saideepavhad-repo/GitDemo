@@ -32,6 +32,7 @@ public class Tableop {
 			
 		}
 		System.out.println(sum); // Print sum of 3rd column
+		System.out.println("sum");
 		
 
 	}
